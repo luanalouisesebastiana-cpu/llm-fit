@@ -1,0 +1,42 @@
+====================================================================
+llm-fit — LLM Fit Checker
+Sua máquina aguenta qual modelo de IA open-source?
+====================================================================
+
+HARDWARE DETECTADO
+  Sistema : Linux 7.0.0-44-generic
+  CPU     : AMD EPYC 9D25 126-Core Processor · 4 núcleos lógicos (4 físicos)
+  RAM     : 8.3 GB
+  GPU     : não identificada (conta feita só com CPU/RAM)
+
+VEREDITOS (quantização Q4_K_M)
+  MODELO                          GGUF  VEREDITO   ONDE RODA              VELOCIDADE EST.
+  ----------------------------------------------------------------
+  Llama 3.2 1B                    0.8G  roda bem   CPU                    ~12.6–28.0 tok/s
+  Gemma 2 2B                      1.7G  roda bem   CPU                    ~8.4–19.6 tok/s
+  Llama 3.2 3B                    2.0G  roda bem   CPU                    ~8.4–19.6 tok/s
+  Phi-3.5 Mini 3.8B               2.4G  roda bem   CPU                    ~8.4–19.6 tok/s
+  Mistral 7B                      4.4G  no limite  CPU                    ~4.2–9.8 tok/s
+  Qwen 2.5 7B                     4.7G  no limite  CPU                    ~4.2–9.8 tok/s
+  DeepSeek-R1 7B (distill)        4.7G  no limite  CPU                    ~4.2–9.8 tok/s
+  Llama 3.1 8B                    4.9G  no limite  CPU                    ~4.2–9.8 tok/s
+  Gemma 2 9B                      5.8G  não roda   —                      —
+  Mistral Nemo 12B                7.1G  não roda   —                      —
+  Qwen 2.5 14B                    9.0G  não roda   —                      —
+  DeepSeek-R1 14B (distill)       9.0G  não roda   —                      —
+  Phi-4 14B                       9.1G  não roda   —                      —
+  Gemma 2 27B                    16.2G  não roda   —                      —
+  Qwen 2.5 32B                   19.9G  não roda   —                      —
+  DeepSeek-R1 32B (distill)      19.9G  não roda   —                      —
+  Mixtral 8x7B (MoE 46.7B)       26.4G  não roda   —                      —
+  Llama 3.1 70B                  40.5G  não roda   —                      —
+  DeepSeek-R1 70B (distill)      40.5G  não roda   —                      —
+  Qwen 2.5 72B                   47.4G  não roda   —                      —
+
+MELHOR MODELO PRA SUA MÁQUINA
+   Phi-3.5 Mini 3.8B — roda bem (CPU · ~8.4–19.6 tok/s estimados)
+  Rode com:  ollama run phi3.5:3.8b
+
+Nota: velocidades são faixas estimadas (llama.cpp/Ollama em hardware
+de consumo), não benchmark. VRAM de GPU não-NVIDIA no Windows
+pode vir incompleta — confira com --json o campo 'source'.
